@@ -36,7 +36,7 @@ public class AllureBinaryManager {
     public static void downloadAndExtract() {
         try {
             String version = LazyHolder.VERSION;
-            Path extractionDir = Paths.get(AllureConstants.EXTRACTION_DIR.toString(), "allure-" + version);
+            Path extractionDir = Paths.get(com.AutomationExercises.utils.Report.AllureConstants.EXTRACTION_DIR.toString(), "allure-" + version);
             //c:\Users\hussi\.m2\repository\allure\allure-2.34.1
             if (Files.exists(extractionDir)) {
                 LogsManager.info("Allure binaries already exist.");

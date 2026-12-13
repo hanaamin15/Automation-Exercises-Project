@@ -1,0 +1,425 @@
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE BaseTest.preCondition()[pri:0, instance:null] 920034686
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE CheckoutTest.setUp()[pri:0, instance:null] 1553537120
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.setUp()[pri:0, instance:null] ==> BaseTest.preCondition()[pri:0, instance:null]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED BaseTest.preCondition()[pri:0, instance:null] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.setUp()[pri:0, instance:null] ==> BaseTest.preCondition()[pri:0, instance:null]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PRED BaseTest.preCondition()[pri:0, instance:null] FROM NODE CheckoutTest.setUp()[pri:0, instance:null]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               BaseTest.preCondition()[pri:0, instance:null]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               CheckoutTest.setUp()[pri:0, instance:null]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE BaseTest.preCondition()[pri:0, instance:null] 920034686
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE InvoiceTest.setUp()[pri:0, instance:null] 138633861
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.setUp()[pri:0, instance:null] ==> BaseTest.preCondition()[pri:0, instance:null]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED BaseTest.preCondition()[pri:0, instance:null] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.setUp()[pri:0, instance:null] ==> BaseTest.preCondition()[pri:0, instance:null]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PRED BaseTest.preCondition()[pri:0, instance:null] FROM NODE InvoiceTest.setUp()[pri:0, instance:null]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               BaseTest.preCondition()[pri:0, instance:null]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               InvoiceTest.setUp()[pri:0, instance:null]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE ProductDetailsTest.preCondition()[pri:0, instance:null] 654253040
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE ProductDetailsTest.setUp()[pri:0, instance:null] 1893600531
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE BaseTest.preCondition()[pri:0, instance:null] 920034686
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE PaymentTest.setUp()[pri:0, instance:null] -522446360
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.setUp()[pri:0, instance:null] ==> BaseTest.preCondition()[pri:0, instance:null]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED BaseTest.preCondition()[pri:0, instance:null] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.setUp()[pri:0, instance:null] ==> BaseTest.preCondition()[pri:0, instance:null]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PRED BaseTest.preCondition()[pri:0, instance:null] FROM NODE PaymentTest.setUp()[pri:0, instance:null]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               BaseTest.preCondition()[pri:0, instance:null]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               PaymentTest.setUp()[pri:0, instance:null]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE ProductsTest.preCondition()[pri:0, instance:null] 282546785
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE ProductsTest.setUp()[pri:0, instance:null] 1190544774
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE LoginTest.preCondition()[pri:0, instance:null] 1053465518
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE LoginTest.setUp()[pri:0, instance:null] 1760267465
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE BaseTest.preCondition()[pri:0, instance:null] 920034686
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE CartTest.preCondition()[pri:0, instance:null] -1646899155
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE CartTest.setUp()[pri:0, instance:null] -872986806
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE RegisterTest.preCondition()[pri:0, instance:null] -847169504
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE RegisterTest.setUp()[pri:0, instance:null] -1684000957
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] -143271764
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] ==> CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] -1422913291
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] 108100492
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] ==> CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] ==> CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] 1550941383
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] ==> CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] ==> CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] ==> CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE CheckoutTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] 104837190
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] ==> CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] ==> CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] ==> CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] -281029672
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] -1851670369
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE InvoiceTest.downloadInvoice()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] 405679372
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.downloadInvoice()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.downloadInvoice()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.downloadInvoice()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.downloadInvoice()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED InvoiceTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.downloadInvoice()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] -130514969
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED InvoiceTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE InvoiceTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] -1318454536
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] -1673307987
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED InvoiceTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE InvoiceTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] -97140690
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.downloadInvoice()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED InvoiceTest.downloadInvoice()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE ProductDetailsTest.verifyReviewMessageWithoutLoginTC()[pri:0, instance:com.AutomationExercises.tests.ProductDetailsTest@7e3d7dd] -622638353
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE ProductDetailsTest.verifyProductDetailsWithoutLoginTC()[pri:0, instance:com.AutomationExercises.tests.ProductDetailsTest@7e3d7dd] 827568297
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE PaymentTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] 1032914391
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] -259187408
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE PaymentTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] 1272409448
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PaymentTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PaymentTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.checkout()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PaymentTest.checkout()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE PaymentTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] 361031351
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PaymentTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE PaymentTest.checkout()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] 973900034
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.checkout()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PaymentTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.checkout()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.checkout()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PaymentTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE PaymentTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] -61138559
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PaymentTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PaymentTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.checkout()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PaymentTest.checkout()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM INDEPENDENT OBJECTS
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE ProductsTest.searchForProductWithoutLogin()[pri:0, instance:com.AutomationExercises.tests.ProductsTest@413bef78] 1903000612
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE ProductsTest.addProductToCartWithoutLogin()[pri:0, instance:com.AutomationExercises.tests.ProductsTest@413bef78] 1825254985
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE LoginTest.validLoginTC()[pri:0, instance:com.AutomationExercises.tests.LoginTest@66383c29] -1085584513
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE LoginTest.inValidLoginUsingInvalidEmailTC()[pri:0, instance:com.AutomationExercises.tests.LoginTest@66383c29] -2032201127
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE LoginTest.inValidLoginUsingInvalidPasswordTC()[pri:0, instance:com.AutomationExercises.tests.LoginTest@66383c29] -1897433326
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE CartTest.verifyProductDetailsOnCartWithoutLogin()[pri:0, instance:com.AutomationExercises.tests.CartTest@5d152bcd] -212398060
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE RegisterTest.validSignUpTC()[pri:0, instance:com.AutomationExercises.tests.RegisterTest@43cb5f38] 1787173311
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE RegisterTest.verifyErrorMessageWhenAccountCreatedBefore()[pri:0, instance:com.AutomationExercises.tests.RegisterTest@43cb5f38] 619553060
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.checkout()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.checkout()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-1] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.downloadInvoice()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-5] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-6] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-8] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] ==> CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-4] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] ==> CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.checkout()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-10] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-9] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-3] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-1] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.downloadInvoice()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-2] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-5] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-6] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-11] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-2] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-5] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] ==> CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-7] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.downloadInvoice()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-8] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] ==> CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-4] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] ==> CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-5] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] ==> CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-8] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] ==> CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] ==> CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-9] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-5] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] ==> CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-6] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-10] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-10] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-11] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-7] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-3] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-1] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.downloadInvoice()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-9] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.checkout()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-10] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.checkout()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-11] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-7] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-1] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.downloadInvoice()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-9] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR PaymentTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] ==> PaymentTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-1] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.downloadInvoice()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-7] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-11] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-7] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] ==> InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-7] [org.testng.internal.Graph] - [Graph]   REMOVED PRED CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] FROM NODE CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-2] [org.testng.internal.Graph] - [Graph]   REMOVED PRED CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] FROM NODE CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-11] [org.testng.internal.Graph] - [Graph]   REMOVED PRED CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] FROM NODE CheckoutTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-8] [org.testng.internal.Graph] - [Graph]   REMOVED PRED CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] FROM NODE CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-5] [org.testng.internal.Graph] - [Graph]   REMOVED PRED CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] FROM NODE CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PRED CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] FROM NODE CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-4] [org.testng.internal.Graph] - [Graph]   REMOVED PRED CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] FROM NODE CheckoutTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-5] [org.testng.internal.Graph] - [Graph]   REMOVED PRED CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] FROM NODE CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PRED CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960] FROM NODE CheckoutTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PRED InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM NODE InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-2] [org.testng.internal.Graph] - [Graph]   REMOVED PRED InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM NODE InvoiceTest.downloadInvoice()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-8] [org.testng.internal.Graph] - [Graph]   REMOVED PRED InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM NODE InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-11] [org.testng.internal.Graph] - [Graph]   REMOVED PRED InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM NODE InvoiceTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-4] [org.testng.internal.Graph] - [Graph]   REMOVED PRED InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM NODE InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-5] [org.testng.internal.Graph] - [Graph]   REMOVED PRED InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM NODE InvoiceTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PRED InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM NODE InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-6] [org.testng.internal.Graph] - [Graph]   REMOVED PRED InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM NODE InvoiceTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-4] [org.testng.internal.Graph] - [Graph]   REMOVED PRED InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM NODE InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-9] [org.testng.internal.Graph] - [Graph]   REMOVED PRED InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM NODE InvoiceTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-2] [org.testng.internal.Graph] - [Graph]   REMOVED PRED InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM NODE InvoiceTest.downloadInvoice()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-10] [org.testng.internal.Graph] - [Graph]   REMOVED PRED InvoiceTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM NODE InvoiceTest.downloadInvoice()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PRED InvoiceTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM NODE InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-1] [org.testng.internal.Graph] - [Graph]   REMOVED PRED InvoiceTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM NODE InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PRED InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM NODE InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-2] [org.testng.internal.Graph] - [Graph]   REMOVED PRED InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM NODE InvoiceTest.downloadInvoice()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-3] [org.testng.internal.Graph] - [Graph]   REMOVED PRED InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM NODE InvoiceTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PRED InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM NODE InvoiceTest.downloadInvoice()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-8] [org.testng.internal.Graph] - [Graph]   REMOVED PRED InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM NODE InvoiceTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-4] [org.testng.internal.Graph] - [Graph]   REMOVED PRED InvoiceTest.downloadInvoice()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709] FROM NODE InvoiceTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PRED PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM NODE PaymentTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-10] [org.testng.internal.Graph] - [Graph]   REMOVED PRED PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM NODE PaymentTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-5] [org.testng.internal.Graph] - [Graph]   REMOVED PRED PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM NODE PaymentTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-7] [org.testng.internal.Graph] - [Graph]   REMOVED PRED PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM NODE PaymentTest.checkout()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-8] [org.testng.internal.Graph] - [Graph]   REMOVED PRED PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM NODE PaymentTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-7] [org.testng.internal.Graph] - [Graph]   REMOVED PRED PaymentTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM NODE PaymentTest.checkout()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-11] [org.testng.internal.Graph] - [Graph]   REMOVED PRED PaymentTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM NODE PaymentTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-10] [org.testng.internal.Graph] - [Graph]   REMOVED PRED PaymentTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM NODE PaymentTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-5] [org.testng.internal.Graph] - [Graph]   REMOVED PRED PaymentTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM NODE PaymentTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-11] [org.testng.internal.Graph] - [Graph]   REMOVED PRED PaymentTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM NODE PaymentTest.checkout()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-7] [org.testng.internal.Graph] - [Graph]   REMOVED PRED PaymentTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM NODE PaymentTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-11] [org.testng.internal.Graph] - [Graph]   REMOVED PRED PaymentTest.checkout()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM NODE PaymentTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-7] [org.testng.internal.Graph] - [Graph]   REMOVED PRED PaymentTest.checkout()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM NODE PaymentTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [ForkJoinPool.commonPool-worker-7] [org.testng.internal.Graph] - [Graph]   REMOVED PRED PaymentTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513] FROM NODE PaymentTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               CartTest.verifyProductDetailsOnCartWithoutLogin()[pri:0, instance:com.AutomationExercises.tests.CartTest@5d152bcd]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               CheckoutTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@2d2b6960]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               InvoiceTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               InvoiceTest.checkout()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               InvoiceTest.downloadInvoice()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               InvoiceTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@461c3709]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               LoginTest.inValidLoginUsingInvalidEmailTC()[pri:0, instance:com.AutomationExercises.tests.LoginTest@66383c29]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               LoginTest.inValidLoginUsingInvalidPasswordTC()[pri:0, instance:com.AutomationExercises.tests.LoginTest@66383c29]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               LoginTest.validLoginTC()[pri:0, instance:com.AutomationExercises.tests.LoginTest@66383c29]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               PaymentTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               PaymentTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               PaymentTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               PaymentTest.checkout()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               PaymentTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               PaymentTest.deleteAccountAsPostCondition()[pri:0, instance:com.AutomationExercises.tests.PaymentTest@3f63a513]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               ProductDetailsTest.verifyProductDetailsWithoutLoginTC()[pri:0, instance:com.AutomationExercises.tests.ProductDetailsTest@7e3d7dd]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               ProductDetailsTest.verifyReviewMessageWithoutLoginTC()[pri:0, instance:com.AutomationExercises.tests.ProductDetailsTest@7e3d7dd]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               ProductsTest.addProductToCartWithoutLogin()[pri:0, instance:com.AutomationExercises.tests.ProductsTest@413bef78]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               ProductsTest.searchForProductWithoutLogin()[pri:0, instance:com.AutomationExercises.tests.ProductsTest@413bef78]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               RegisterTest.validSignUpTC()[pri:0, instance:com.AutomationExercises.tests.RegisterTest@43cb5f38]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph]               RegisterTest.verifyErrorMessageWhenAccountCreatedBefore()[pri:0, instance:com.AutomationExercises.tests.RegisterTest@43cb5f38]
+[TRACE] 13-12-2026 14:00:05 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[INFO] 13-12-2026 14:00:05 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Test Execution started
+[ERROR] 13-12-2026 14:00:05 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Failed to delete file/Users/hana.amin/IdeaProjects/DemoBlazeTAF/test-outputs/Logs/test.log/Users/hana.amin/IdeaProjects/DemoBlazeTAF/test-outputs/Logs/test.log
+[INFO] 13-12-2026 14:00:05 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directories cleaned
+[INFO] 13-12-2026 14:00:05 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directory createdtest-output/Screenshots/
+[INFO] 13-12-2026 14:00:05 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directory createdsrc/test/resources/downloads/
+[INFO] 13-12-2026 14:00:05 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directories created
+[INFO] 13-12-2026 14:00:05 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Properties file loaded
+[INFO] 13-12-2026 14:00:06 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure environment variables set.
+[INFO] 13-12-2026 14:00:07 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure binaries already exist.
+[INFO] 13-12-2026 14:00:07 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure Environment variables set
+[INFO] 13-12-2026 14:00:07 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Initializing GUIDriver with browser : Chrome
+[INFO] 13-12-2026 14:00:07 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Browser type: CHROME
+[INFO] 13-12-2026 14:00:14 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Navigate to URL : https://www.automationexercise.com
+[INFO] 13-12-2026 14:00:14 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Test CaseregisterNewAccountstarted
+[DEBUG] 13-12-2026 14:00:14 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['email']
+[DEBUG] 13-12-2026 14:00:15 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['name']
+[DEBUG] 13-12-2026 14:00:15 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['password']
+[DEBUG] 13-12-2026 14:00:15 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['titleMale']
+[DEBUG] 13-12-2026 14:00:15 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['day']
+[DEBUG] 13-12-2026 14:00:15 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['month']
+[DEBUG] 13-12-2026 14:00:15 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['year']
+[DEBUG] 13-12-2026 14:00:15 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['firstName']
+[DEBUG] 13-12-2026 14:00:15 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['lastName']
+[DEBUG] 13-12-2026 14:00:15 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['companyName']
+[DEBUG] 13-12-2026 14:00:15 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['address1']
+[DEBUG] 13-12-2026 14:00:15 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['address2']
+[DEBUG] 13-12-2026 14:00:15 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['country']
+[DEBUG] 13-12-2026 14:00:15 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['zipcode']
+[DEBUG] 13-12-2026 14:00:15 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['state']
+[DEBUG] 13-12-2026 14:00:15 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['city']
+[DEBUG] 13-12-2026 14:00:15 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['mobileNumber']
+[DEBUG] 13-12-2026 14:00:16 [main] [org.apache.http.impl.conn.BasicClientConnectionManager] - Get connection for route {s}->https://www.automationexercise.com:443
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.impl.conn.DefaultClientConnectionOperator] - Connecting to www.automationexercise.com:443
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.client.protocol.RequestAddCookies] - CookieSpec selected: ignoreCookies
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.client.protocol.RequestAuthCache] - Auth cache not set in the context
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.client.protocol.RequestTargetAuthentication] - Target auth state: UNCHALLENGED
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.client.protocol.RequestProxyAuthentication] - Proxy auth state: UNCHALLENGED
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.impl.client.DefaultHttpClient] - Attempt 1 to execute request
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.impl.conn.DefaultClientConnection] - Sending request: POST /api/createAccount HTTP/1.1
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.wire] -  >> "POST /api/createAccount HTTP/1.1[\r][\n]"
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.wire] -  >> "Accept: */*[\r][\n]"
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.wire] -  >> "Content-Type: application/x-www-form-urlencoded; charset=ISO-8859-1[\r][\n]"
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.wire] -  >> "Content-Length: 394[\r][\n]"
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.wire] -  >> "Host: www.automationexercise.com[\r][\n]"
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.wire] -  >> "Connection: Keep-Alive[\r][\n]"
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.wire] -  >> "User-Agent: Apache-HttpClient/4.5.7 (Java/26.0.1)[\r][\n]"
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.wire] -  >> "Accept-Encoding: gzip,deflate[\r][\n]"
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.wire] -  >> "[\r][\n]"
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.headers] - >> POST /api/createAccount HTTP/1.1
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.headers] - >> Accept: */*
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.headers] - >> Content-Type: application/x-www-form-urlencoded; charset=ISO-8859-1
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.headers] - >> Content-Length: 394
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.headers] - >> Host: www.automationexercise.com
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.headers] - >> Connection: Keep-Alive
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.headers] - >> User-Agent: Apache-HttpClient/4.5.7 (Java/26.0.1)
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.headers] - >> Accept-Encoding: gzip,deflate
+[DEBUG] 13-12-2026 14:00:18 [main] [org.apache.http.wire] -  >> "country=India&firstname=Automation_checkout&address2=Automation_Address2&city=Automation_City&birth_month=January&address1=Automation_Address1&birth_date=1&title=Mr&birth_year=1990&lastname=Automation_LastName&zipcode=12345&password=P%40ssw0rd&name=Automation_checkout&company=Automation_Company&state=Automation_State&mobile_number=0123456789&email=automationcheckout_1797163205688%40gmail.com"
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.wire] -  << "HTTP/1.1 200 OK[\r][\n]"
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.wire] -  << "Date: Sun, 13 Dec 2026 12:00:19 GMT[\r][\n]"
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.wire] -  << "Content-Type: text/html; charset=utf-8[\r][\n]"
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.wire] -  << "Content-Length: 49[\r][\n]"
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.wire] -  << "Connection: keep-alive[\r][\n]"
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.wire] -  << "vary: Accept,Cookie[\r][\n]"
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.wire] -  << "referrer-policy: same-origin[\r][\n]"
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.wire] -  << "x-frame-options: DENY[\r][\n]"
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.wire] -  << "x-content-type-options: nosniff[\r][\n]"
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.wire] -  << "allow: OPTIONS, POST[\r][\n]"
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.wire] -  << "x-powered-by: Phusion Passenger(R) 6.3.0[\r][\n]"
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.wire] -  << "status: 200 OK[\r][\n]"
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.wire] -  << "Server: cloudflare[\r][\n]"
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.wire] -  << "cf-cache-status: DYNAMIC[\r][\n]"
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.wire] -  << "Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=JfQFAKe9op%2FiuYADHq9RIHdogxvNHfFc8VfSRZrzhjRbCSCk5Usz%2FZp%2FtTxl0qhkkoQXE%2BijmWf6e83h392levYvkvt3oH5fHbisWKTLyr0Tk6EXDenG%2BkpBToM5jzH%2B%2BVZCUz8E%2B8dQ%2FiwAbA%3D%3D"}]}[\r][\n]"
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.wire] -  << "Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}[\r][\n]"
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.wire] -  << "CF-RAY: a694cec72fa50b5b-CDG[\r][\n]"
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.wire] -  << "alt-svc: h3=":443"; ma=86400[\r][\n]"
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.wire] -  << "[\r][\n]"
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.impl.conn.DefaultClientConnection] - Receiving response: HTTP/1.1 200 OK
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.headers] - << HTTP/1.1 200 OK
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.headers] - << Date: Sun, 13 Dec 2026 12:00:19 GMT
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.headers] - << Content-Type: text/html; charset=utf-8
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.headers] - << Content-Length: 49
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.headers] - << Connection: keep-alive
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.headers] - << vary: Accept,Cookie
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.headers] - << referrer-policy: same-origin
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.headers] - << x-frame-options: DENY
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.headers] - << x-content-type-options: nosniff
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.headers] - << allow: OPTIONS, POST
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.headers] - << x-powered-by: Phusion Passenger(R) 6.3.0
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.headers] - << status: 200 OK
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.headers] - << Server: cloudflare
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.headers] - << cf-cache-status: DYNAMIC
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.headers] - << Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=JfQFAKe9op%2FiuYADHq9RIHdogxvNHfFc8VfSRZrzhjRbCSCk5Usz%2FZp%2FtTxl0qhkkoQXE%2BijmWf6e83h392levYvkvt3oH5fHbisWKTLyr0Tk6EXDenG%2BkpBToM5jzH%2B%2BVZCUz8E%2B8dQ%2FiwAbA%3D%3D"}]}
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.headers] - << Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.headers] - << CF-RAY: a694cec72fa50b5b-CDG
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.headers] - << alt-svc: h3=":443"; ma=86400
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.impl.client.DefaultHttpClient] - Connection can be kept alive indefinitely
+[DEBUG] 13-12-2026 14:00:19 [main] [io.restassured.internal.RestAssuredHttpBuilder] - Parsing response as: text/html; charset=utf-8
+[DEBUG] 13-12-2026 14:00:19 [main] [io.restassured.internal.RestAssuredHttpBuilder] - Parsed data to instance of: class org.apache.http.conn.EofSensorInputStream
+[INFO] 13-12-2026 14:00:19 [main] [com.AutomationExercises.utils.Logs.LogsManager] - io.restassured.internal.RestAssuredResponseImpl@2ce7d43
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.wire] -  << "{"responseCode": 201, "message": "User created!"}"
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.impl.conn.BasicClientConnectionManager] - Releasing connection org.apache.http.impl.conn.ManagedClientConnectionImpl@62099f75
+[DEBUG] 13-12-2026 14:00:19 [main] [org.apache.http.impl.conn.BasicClientConnectionManager] - Connection can be kept alive indefinitely
