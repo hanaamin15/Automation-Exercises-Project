@@ -26,11 +26,12 @@ jobs:
       steps:
         - name: checkout Code
           uses: actions/checkout@v5
-        - name: setup java
+        - name: Setup Java
           uses: actions/setup-java@v4
           with:
-            distribution: 'zulu' # See 'Supported distributions' for available options
-            java-version: '21'
+            distribution: 'zulu'
+            java-version: '26'
+            cache: maven
 
         - name: setup maven
           uses: stCarolas/setup-maven@v5
