@@ -1,0 +1,154 @@
+[DEBUG] 10-12-2026 11:13:55 [main] [org.testng.TestNG] - suiteXmlPath: "/Users/hana.amin/Library/Caches/JetBrains/IntelliJIdea2026.1/temp-testng-customsuite.xml"
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE BaseTest.preCondition()[pri:0, instance:null] 920034686
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE CheckoutTest.setUp()[pri:0, instance:null] 1553537120
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.setUp()[pri:0, instance:null] ==> BaseTest.preCondition()[pri:0, instance:null]
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]   REMOVED BaseTest.preCondition()[pri:0, instance:null] FROM INDEPENDENT OBJECTS
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.setUp()[pri:0, instance:null] ==> BaseTest.preCondition()[pri:0, instance:null]
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PRED BaseTest.preCondition()[pri:0, instance:null] FROM NODE CheckoutTest.setUp()[pri:0, instance:null]
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]               BaseTest.preCondition()[pri:0, instance:null]
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]               CheckoutTest.setUp()[pri:0, instance:null]
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] 655750434
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] ==> CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]   REMOVED CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] FROM INDEPENDENT OBJECTS
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] -623891093
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] 907122690
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] ==> CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]   REMOVED CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] FROM INDEPENDENT OBJECTS
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] ==> CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]   REMOVED CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] FROM INDEPENDENT OBJECTS
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] -1945003715
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] ==> CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]   REMOVED CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] FROM INDEPENDENT OBJECTS
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] ==> CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]   REMOVED CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] FROM INDEPENDENT OBJECTS
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] ==> CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]   REMOVED CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] FROM INDEPENDENT OBJECTS
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] ==> CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [ForkJoinPool.commonPool-worker-2] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] ==> CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] ==> CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [ForkJoinPool.commonPool-worker-1] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] ==> CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [ForkJoinPool.commonPool-worker-1] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] ==> CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [ForkJoinPool.commonPool-worker-1] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] ==> CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PRED CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] FROM NODE CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [ForkJoinPool.commonPool-worker-3] [org.testng.internal.Graph] - [Graph]   REMOVED PRED CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] FROM NODE CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [ForkJoinPool.commonPool-worker-2] [org.testng.internal.Graph] - [Graph]   REMOVED PRED CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] FROM NODE CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PRED CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] FROM NODE CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [ForkJoinPool.commonPool-worker-2] [org.testng.internal.Graph] - [Graph]   REMOVED PRED CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] FROM NODE CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PRED CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6] FROM NODE CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]               CheckoutTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]               CheckoutTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]               CheckoutTest.addProductToCart()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph]               CheckoutTest.checkout()[pri:0, instance:com.AutomationExercises.tests.CheckoutTest@5ccb85d6]
+[TRACE] 10-12-2026 11:13:56 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[INFO] 10-12-2026 11:13:56 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Test Execution started
+[ERROR] 10-12-2026 11:13:56 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Failed to delete file/Users/hana.amin/IdeaProjects/DemoBlazeTAF/test-outputs/Logs/test.log/Users/hana.amin/IdeaProjects/DemoBlazeTAF/test-outputs/Logs/test.log
+[INFO] 10-12-2026 11:13:56 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directories cleaned
+[INFO] 10-12-2026 11:13:56 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directory createdtest-output/Screenshots/
+[INFO] 10-12-2026 11:13:56 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directories created
+[INFO] 10-12-2026 11:13:56 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Properties file loaded
+[INFO] 10-12-2026 11:13:56 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure environment variables set.
+[INFO] 10-12-2026 11:13:58 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure binaries already exist.
+[INFO] 10-12-2026 11:13:58 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure Environment variables set
+[INFO] 10-12-2026 11:13:58 [main] [org.testng.internal.Utils] - [TestNG] Running:
+  /Users/hana.amin/Library/Caches/JetBrains/IntelliJIdea2026.1/temp-testng-customsuite.xml
+
+[INFO] 10-12-2026 11:13:58 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Initializing GUIDriver with browser : CHROME
+[INFO] 10-12-2026 11:13:58 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Browser type: CHROME
+[INFO] 10-12-2026 11:14:04 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Navigate to URL : https://www.automationexercise.com
+[INFO] 10-12-2026 11:14:04 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Test CaseregisterNewAccountstarted
+[DEBUG] 10-12-2026 11:14:04 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['email']
+[DEBUG] 10-12-2026 11:14:05 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['name']
+[DEBUG] 10-12-2026 11:14:05 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['password']
+[DEBUG] 10-12-2026 11:14:05 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['titleMale']
+[DEBUG] 10-12-2026 11:14:05 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['day']
+[DEBUG] 10-12-2026 11:14:05 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['month']
+[DEBUG] 10-12-2026 11:14:05 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['year']
+[DEBUG] 10-12-2026 11:14:05 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['firstName']
+[DEBUG] 10-12-2026 11:14:05 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['lastName']
+[DEBUG] 10-12-2026 11:14:05 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['companyName']
+[DEBUG] 10-12-2026 11:14:05 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['address1']
+[DEBUG] 10-12-2026 11:14:05 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['address2']
+[DEBUG] 10-12-2026 11:14:05 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['country']
+[DEBUG] 10-12-2026 11:14:05 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['zipcode']
+[DEBUG] 10-12-2026 11:14:05 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['state']
+[DEBUG] 10-12-2026 11:14:05 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['city']
+[DEBUG] 10-12-2026 11:14:05 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['mobileNumber']
+[DEBUG] 10-12-2026 11:14:05 [main] [org.apache.http.impl.conn.BasicClientConnectionManager] - Get connection for route {s}->https://www.automationexercise.com:443
+[DEBUG] 10-12-2026 11:14:05 [main] [org.apache.http.impl.conn.DefaultClientConnectionOperator] - Connecting to www.automationexercise.com:443
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.client.protocol.RequestAddCookies] - CookieSpec selected: ignoreCookies
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.client.protocol.RequestAuthCache] - Auth cache not set in the context
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.client.protocol.RequestTargetAuthentication] - Target auth state: UNCHALLENGED
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.client.protocol.RequestProxyAuthentication] - Proxy auth state: UNCHALLENGED
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.impl.client.DefaultHttpClient] - Attempt 1 to execute request
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.impl.conn.DefaultClientConnection] - Sending request: POST /api/createAccount HTTP/1.1
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  >> "POST /api/createAccount HTTP/1.1[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  >> "Accept: */*[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  >> "Content-Type: application/x-www-form-urlencoded; charset=ISO-8859-1[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  >> "Content-Length: 394[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  >> "Host: www.automationexercise.com[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  >> "Connection: Keep-Alive[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  >> "User-Agent: Apache-HttpClient/4.5.7 (Java/26.0.1)[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  >> "Accept-Encoding: gzip,deflate[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  >> "[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - >> POST /api/createAccount HTTP/1.1
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - >> Accept: */*
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - >> Content-Type: application/x-www-form-urlencoded; charset=ISO-8859-1
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - >> Content-Length: 394
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - >> Host: www.automationexercise.com
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - >> Connection: Keep-Alive
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - >> User-Agent: Apache-HttpClient/4.5.7 (Java/26.0.1)
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - >> Accept-Encoding: gzip,deflate
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  >> "country=India&firstname=Automation_checkout&address2=Automation_Address2&city=Automation_City&birth_month=January&address1=Automation_Address1&birth_date=1&title=Mr&birth_year=1990&lastname=Automation_LastName&zipcode=12345&password=P%40ssw0rd&name=Automation_checkout&company=Automation_Company&state=Automation_State&mobile_number=0123456789&email=automationcheckout_1796894036291%40gmail.com"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  << "HTTP/1.1 200 OK[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  << "Date: Thu, 10 Dec 2026 09:14:06 GMT[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  << "Content-Type: text/html; charset=utf-8[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  << "Content-Length: 49[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  << "Connection: keep-alive[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  << "vary: Accept,Cookie[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  << "referrer-policy: same-origin[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  << "x-frame-options: DENY[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  << "x-content-type-options: nosniff[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  << "allow: POST, OPTIONS[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  << "x-powered-by: Phusion Passenger(R) 6.3.0[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  << "status: 200 OK[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  << "Server: cloudflare[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  << "cf-cache-status: DYNAMIC[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  << "Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=mC7BPpwK62e3YMQXIXqTN3%2FZCd%2Fnzha3wVhEL%2FCmf3sDHJXdpMIJiwLJ%2BGrotuBp49MfPM0LyLjbJpNLNsNP1p%2BvPHZ71tf2iyAPG9jyHGKL%2BrO8W7YKWw4pZkriDcg68OQKLLxqbmYMCLgMow%3D%3D"}]}[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  << "Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  << "CF-RAY: a67b232cdb49a2c7-CDG[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  << "alt-svc: h3=":443"; ma=86400[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  << "[\r][\n]"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.impl.conn.DefaultClientConnection] - Receiving response: HTTP/1.1 200 OK
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - << HTTP/1.1 200 OK
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - << Date: Thu, 10 Dec 2026 09:14:06 GMT
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - << Content-Type: text/html; charset=utf-8
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - << Content-Length: 49
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - << Connection: keep-alive
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - << vary: Accept,Cookie
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - << referrer-policy: same-origin
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - << x-frame-options: DENY
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - << x-content-type-options: nosniff
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - << allow: POST, OPTIONS
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - << x-powered-by: Phusion Passenger(R) 6.3.0
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - << status: 200 OK
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - << Server: cloudflare
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - << cf-cache-status: DYNAMIC
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - << Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=mC7BPpwK62e3YMQXIXqTN3%2FZCd%2Fnzha3wVhEL%2FCmf3sDHJXdpMIJiwLJ%2BGrotuBp49MfPM0LyLjbJpNLNsNP1p%2BvPHZ71tf2iyAPG9jyHGKL%2BrO8W7YKWw4pZkriDcg68OQKLLxqbmYMCLgMow%3D%3D"}]}
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - << Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - << CF-RAY: a67b232cdb49a2c7-CDG
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.headers] - << alt-svc: h3=":443"; ma=86400
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.impl.client.DefaultHttpClient] - Connection can be kept alive indefinitely
+[DEBUG] 10-12-2026 11:14:06 [main] [io.restassured.internal.RestAssuredHttpBuilder] - Parsing response as: text/html; charset=utf-8
+[DEBUG] 10-12-2026 11:14:06 [main] [io.restassured.internal.RestAssuredHttpBuilder] - Parsed data to instance of: class org.apache.http.conn.EofSensorInputStream
+[INFO] 10-12-2026 11:14:06 [main] [com.AutomationExercises.utils.Logs.LogsManager] - io.restassured.internal.RestAssuredResponseImpl@63d8590c
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.wire] -  << "{"responseCode": 201, "message": "User created!"}"
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.impl.conn.BasicClientConnectionManager] - Releasing connection org.apache.http.impl.conn.ManagedClientConnectionImpl@12504d49
+[DEBUG] 10-12-2026 11:14:06 [main] [org.apache.http.impl.conn.BasicClientConnectionManager] - Connection can be kept alive indefinitely
+[INFO] 10-12-2026 11:14:07 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Capturing screenshot succeeded

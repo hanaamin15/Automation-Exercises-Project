@@ -1,0 +1,150 @@
+[DEBUG] 05-12-2026 12:53:47 [main] [org.apache.http.impl.conn.BasicClientConnectionManager] - Get connection for route {s}->https://www.automationexercise.com:443
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.impl.conn.DefaultClientConnectionOperator] - Connecting to www.automationexercise.com:443
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.client.protocol.RequestAddCookies] - CookieSpec selected: ignoreCookies
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.client.protocol.RequestAuthCache] - Auth cache not set in the context
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.client.protocol.RequestTargetAuthentication] - Target auth state: UNCHALLENGED
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.client.protocol.RequestProxyAuthentication] - Proxy auth state: UNCHALLENGED
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.impl.client.DefaultHttpClient] - Attempt 1 to execute request
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.impl.conn.DefaultClientConnection] - Sending request: POST /api/createAccount HTTP/1.1
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.wire] -  >> "POST /api/createAccount HTTP/1.1[\r][\n]"
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.wire] -  >> "Accept: */*[\r][\n]"
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.wire] -  >> "Content-Type: application/x-www-form-urlencoded; charset=ISO-8859-1[\r][\n]"
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.wire] -  >> "Content-Length: 387[\r][\n]"
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.wire] -  >> "Host: www.automationexercise.com[\r][\n]"
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.wire] -  >> "Connection: Keep-Alive[\r][\n]"
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.wire] -  >> "User-Agent: Apache-HttpClient/4.5.7 (Java/26.0.1)[\r][\n]"
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.wire] -  >> "Accept-Encoding: gzip,deflate[\r][\n]"
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.wire] -  >> "[\r][\n]"
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.headers] - >> POST /api/createAccount HTTP/1.1
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.headers] - >> Accept: */*
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.headers] - >> Content-Type: application/x-www-form-urlencoded; charset=ISO-8859-1
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.headers] - >> Content-Length: 387
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.headers] - >> Host: www.automationexercise.com
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.headers] - >> Connection: Keep-Alive
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.headers] - >> User-Agent: Apache-HttpClient/4.5.7 (Java/26.0.1)
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.headers] - >> Accept-Encoding: gzip,deflate
+[DEBUG] 05-12-2026 12:53:48 [main] [org.apache.http.wire] -  >> "country=India&firstname=Automation_FirstName&address2=Automation_Address2&city=Automation_City&birth_month=January&address1=Automation_Address1&birth_date=1&title=Mr&birth_year=1990&lastname=Automation_LastName&zipcode=12345&password=P%40ssw0rd&name=Automation_Test&company=Automation_Company&state=Automation_State&mobile_number=0123456789&email=automationtest_1796468027013%40gmail.com"
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.wire] -  << "HTTP/1.1 200 OK[\r][\n]"
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.wire] -  << "Date: Sat, 05 Dec 2026 10:53:49 GMT[\r][\n]"
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.wire] -  << "Content-Type: text/html; charset=utf-8[\r][\n]"
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.wire] -  << "Content-Length: 49[\r][\n]"
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.wire] -  << "Connection: keep-alive[\r][\n]"
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.wire] -  << "vary: Accept,Cookie[\r][\n]"
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.wire] -  << "referrer-policy: same-origin[\r][\n]"
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.wire] -  << "x-frame-options: DENY[\r][\n]"
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.wire] -  << "x-content-type-options: nosniff[\r][\n]"
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.wire] -  << "allow: POST, OPTIONS[\r][\n]"
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.wire] -  << "x-powered-by: Phusion Passenger(R) 6.2.2[\r][\n]"
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.wire] -  << "status: 200 OK[\r][\n]"
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.wire] -  << "Server: cloudflare[\r][\n]"
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.wire] -  << "cf-cache-status: DYNAMIC[\r][\n]"
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.wire] -  << "Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=8qy%2FMAPxn4X%2BUizgEKUGgVaMCinUsLH%2FyUADc3vEl6ArdOgo04hX4e9kXPu6I3UiZFuSXXjIgkzduGQKXtWn94xMjXc8qDQYJcTRIKvCL%2BPt1hSfrahuPV3jiHOUQrmOZDTEwFHwXfM9Z7EFgA%3D%3D"}]}[\r][\n]"
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.wire] -  << "Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}[\r][\n]"
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.wire] -  << "CF-RAY: a65282598c75e189-MRS[\r][\n]"
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.wire] -  << "alt-svc: h3=":443"; ma=86400[\r][\n]"
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.wire] -  << "[\r][\n]"
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.impl.conn.DefaultClientConnection] - Receiving response: HTTP/1.1 200 OK
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.headers] - << HTTP/1.1 200 OK
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.headers] - << Date: Sat, 05 Dec 2026 10:53:49 GMT
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.headers] - << Content-Type: text/html; charset=utf-8
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.headers] - << Content-Length: 49
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.headers] - << Connection: keep-alive
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.headers] - << vary: Accept,Cookie
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.headers] - << referrer-policy: same-origin
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.headers] - << x-frame-options: DENY
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.headers] - << x-content-type-options: nosniff
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.headers] - << allow: POST, OPTIONS
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.headers] - << x-powered-by: Phusion Passenger(R) 6.2.2
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.headers] - << status: 200 OK
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.headers] - << Server: cloudflare
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.headers] - << cf-cache-status: DYNAMIC
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.headers] - << Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=8qy%2FMAPxn4X%2BUizgEKUGgVaMCinUsLH%2FyUADc3vEl6ArdOgo04hX4e9kXPu6I3UiZFuSXXjIgkzduGQKXtWn94xMjXc8qDQYJcTRIKvCL%2BPt1hSfrahuPV3jiHOUQrmOZDTEwFHwXfM9Z7EFgA%3D%3D"}]}
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.headers] - << Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.headers] - << CF-RAY: a65282598c75e189-MRS
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.headers] - << alt-svc: h3=":443"; ma=86400
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.impl.client.DefaultHttpClient] - Connection can be kept alive indefinitely
+[DEBUG] 05-12-2026 12:53:49 [main] [io.restassured.internal.RestAssuredHttpBuilder] - Parsing response as: text/html; charset=utf-8
+[DEBUG] 05-12-2026 12:53:49 [main] [io.restassured.internal.RestAssuredHttpBuilder] - Parsed data to instance of: class org.apache.http.conn.EofSensorInputStream
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.wire] -  << "{"responseCode": 201, "message": "User created!"}"
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.impl.conn.BasicClientConnectionManager] - Releasing connection org.apache.http.impl.conn.ManagedClientConnectionImpl@5205b2e5
+[DEBUG] 05-12-2026 12:53:49 [main] [org.apache.http.impl.conn.BasicClientConnectionManager] - Connection can be kept alive indefinitely
+[TRACE] 05-12-2026 12:53:50 [main] [io.qameta.allure.util.ReflectionUtils] - Unable to read value via field actualDefined
+java.lang.NoSuchFieldException: actualDefined
+	at java.base/java.lang.Class.getField(Class.java:2068)
+	at io.qameta.allure.util.ReflectionUtils.getFieldValue(ReflectionUtils.java:76)
+	at io.qameta.allure.util.ReflectionUtils.getValue(ReflectionUtils.java:54)
+	at io.qameta.allure.util.ReflectionUtils.getBooleanValue(ReflectionUtils.java:69)
+	at io.qameta.allure.util.ResultsUtils.getRichErrorProperty(ResultsUtils.java:959)
+	at io.qameta.allure.util.ResultsUtils.lambda$getStatusDetails$8(ResultsUtils.java:727)
+	at java.base/java.util.Optional.map(Optional.java:264)
+	at io.qameta.allure.util.ResultsUtils.getStatusDetails(ResultsUtils.java:719)
+	at io.qameta.allure.aspects.StepsAspects.lambda$stepFailed$0(StepsAspects.java:119)
+	at io.qameta.allure.AllureLifecycle.updateStep(AllureLifecycle.java:716)
+	at io.qameta.allure.aspects.StepsAspects.stepFailed(StepsAspects.java:115)
+	at com.AutomationExercises.apis.UserManagementAPI.verifyUserCreatedSuccessfully(UserManagementAPI.java:72)
+	at com.AutomationExercises.tests.RegisterTest.verifyErrorMessageWhenAccountCreatedBefore(RegisterTest.java:62)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:65)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+[TRACE] 05-12-2026 12:53:50 [main] [io.qameta.allure.util.ReflectionUtils] - Unable to read value via field expectedDefined
+java.lang.NoSuchFieldException: expectedDefined
+	at java.base/java.lang.Class.getField(Class.java:2068)
+	at io.qameta.allure.util.ReflectionUtils.getFieldValue(ReflectionUtils.java:76)
+	at io.qameta.allure.util.ReflectionUtils.getValue(ReflectionUtils.java:54)
+	at io.qameta.allure.util.ReflectionUtils.getBooleanValue(ReflectionUtils.java:69)
+	at io.qameta.allure.util.ResultsUtils.getRichErrorProperty(ResultsUtils.java:959)
+	at io.qameta.allure.util.ResultsUtils.lambda$getStatusDetails$8(ResultsUtils.java:728)
+	at java.base/java.util.Optional.map(Optional.java:264)
+	at io.qameta.allure.util.ResultsUtils.getStatusDetails(ResultsUtils.java:719)
+	at io.qameta.allure.aspects.StepsAspects.lambda$stepFailed$0(StepsAspects.java:119)
+	at io.qameta.allure.AllureLifecycle.updateStep(AllureLifecycle.java:716)
+	at io.qameta.allure.aspects.StepsAspects.stepFailed(StepsAspects.java:115)
+	at com.AutomationExercises.apis.UserManagementAPI.verifyUserCreatedSuccessfully(UserManagementAPI.java:72)
+	at com.AutomationExercises.tests.RegisterTest.verifyErrorMessageWhenAccountCreatedBefore(RegisterTest.java:62)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:65)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)

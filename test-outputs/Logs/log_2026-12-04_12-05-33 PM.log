@@ -1,0 +1,22 @@
+[DEBUG] 04-12-2026 12:05:34 [main] [org.testng.TestNG] - suiteXmlPath: "/Users/hana.amin/Library/Caches/JetBrains/IntelliJIdea2026.1/temp-testng-customsuite.xml"
+[TRACE] 04-12-2026 12:05:34 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE BaseTest.preCondition()[pri:0, instance:null] 920034686
+[TRACE] 04-12-2026 12:05:34 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 04-12-2026 12:05:34 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 04-12-2026 12:05:34 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 04-12-2026 12:05:34 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 04-12-2026 12:05:34 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE RegisterTest.setUp()[pri:0, instance:null] -1684000957
+[TRACE] 04-12-2026 12:05:34 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 04-12-2026 12:05:34 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 04-12-2026 12:05:34 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 04-12-2026 12:05:34 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 04-12-2026 12:05:34 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE RegisterTest.validSignUpTC()[pri:0, instance:com.AutomationExercises.tests.RegisterTest@6435fa1c] -1963936605
+[TRACE] 04-12-2026 12:05:34 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 04-12-2026 12:05:34 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 04-12-2026 12:05:34 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 04-12-2026 12:05:34 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[INFO] 04-12-2026 12:05:34 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Test Execution started
+[INFO] 04-12-2026 12:05:34 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directories cleaned
+[INFO] 04-12-2026 12:05:34 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directory createdtest-output/Screenshots/
+[INFO] 04-12-2026 12:05:34 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directories created
+[INFO] 04-12-2026 12:05:34 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Properties file loaded
+[INFO] 04-12-2026 12:05:34 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure environment variables set.

@@ -1,0 +1,145 @@
+[TRACE] 12-12-2026 12:15:09 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE RegisterTest.preCondition()[pri:0, instance:null] -847169504
+[TRACE] 12-12-2026 12:15:09 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 12-12-2026 12:15:09 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 12-12-2026 12:15:09 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 12-12-2026 12:15:09 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 12-12-2026 12:15:09 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE RegisterTest.setUp()[pri:0, instance:null] -1684000957
+[TRACE] 12-12-2026 12:15:09 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 12-12-2026 12:15:09 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 12-12-2026 12:15:09 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 12-12-2026 12:15:09 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 12-12-2026 12:15:09 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE RegisterTest.validSignUpTC()[pri:0, instance:com.AutomationExercises.tests.RegisterTest@4214ae8f] 1758423318
+[TRACE] 12-12-2026 12:15:09 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 12-12-2026 12:15:09 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 12-12-2026 12:15:09 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 12-12-2026 12:15:09 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[INFO] 12-12-2026 12:15:09 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Test Execution started
+[ERROR] 12-12-2026 12:15:09 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Failed to delete file/Users/hana.amin/IdeaProjects/DemoBlazeTAF/test-outputs/Logs/test.log/Users/hana.amin/IdeaProjects/DemoBlazeTAF/test-outputs/Logs/test.log
+[INFO] 12-12-2026 12:15:09 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directories cleaned
+[INFO] 12-12-2026 12:15:09 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directory createdtest-output/Screenshots/
+[INFO] 12-12-2026 12:15:09 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directory createdsrc/test/resources/downloads/
+[INFO] 12-12-2026 12:15:09 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directories created
+[INFO] 12-12-2026 12:15:09 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Properties file loaded
+[INFO] 12-12-2026 12:15:09 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure environment variables set.
+[INFO] 12-12-2026 12:15:11 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure binaries already exist.
+[INFO] 12-12-2026 12:15:11 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure Environment variables set
+[INFO] 12-12-2026 12:15:11 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Initializing GUIDriver with browser : CHROME
+[INFO] 12-12-2026 12:15:11 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Browser type: CHROME
+[INFO] 12-12-2026 12:15:15 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Navigate to URL : https://www.automationexercise.com
+[INFO] 12-12-2026 12:15:16 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Test CasevalidSignUpTCstarted
+[DEBUG] 12-12-2026 12:15:18 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['name']
+[DEBUG] 12-12-2026 12:15:18 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['email']
+[DEBUG] 12-12-2026 12:15:21 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['titleMale']
+[DEBUG] 12-12-2026 12:15:21 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['password']
+[DEBUG] 12-12-2026 12:15:21 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['day']
+[DEBUG] 12-12-2026 12:15:21 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['month']
+[DEBUG] 12-12-2026 12:15:21 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['year']
+[DEBUG] 12-12-2026 12:15:21 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['firstName']
+[DEBUG] 12-12-2026 12:15:21 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['lastName']
+[DEBUG] 12-12-2026 12:15:21 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['companyName']
+[DEBUG] 12-12-2026 12:15:21 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['address1']
+[DEBUG] 12-12-2026 12:15:21 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['address2']
+[DEBUG] 12-12-2026 12:15:21 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['country']
+[DEBUG] 12-12-2026 12:15:21 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['state']
+[DEBUG] 12-12-2026 12:15:21 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['city']
+[DEBUG] 12-12-2026 12:15:21 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['zipcode']
+[DEBUG] 12-12-2026 12:15:21 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['mobileNumber']
+[INFO] 12-12-2026 12:15:21 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Element clicked : By.cssSelector: input[name='title'][value='Mr']
+[INFO] 12-12-2026 12:15:22 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Element type : P@ssw0rdinto elementBy.id: password
+[INFO] 12-12-2026 12:15:23 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Selected value: 1 from dropdown: By.id: days
+[INFO] 12-12-2026 12:15:23 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Selected value: January from dropdown: By.id: months
+[INFO] 12-12-2026 12:15:24 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Selected value: 1990 from dropdown: By.id: years
+[INFO] 12-12-2026 12:15:24 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Element clicked : By.id: newsletter
+[INFO] 12-12-2026 12:15:24 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Element clicked : By.id: optin
+[INFO] 12-12-2026 12:15:24 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Element type : Automation_FirstNameinto elementBy.id: first_name
+[INFO] 12-12-2026 12:15:24 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Element type : Automation_LastNameinto elementBy.id: last_name
+[INFO] 12-12-2026 12:15:24 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Element type : Automation_Companyinto elementBy.id: company
+[INFO] 12-12-2026 12:15:24 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Element type : Automation_Address1into elementBy.id: address1
+[INFO] 12-12-2026 12:15:24 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Element type : Automation_Address2into elementBy.id: address2
+[INFO] 12-12-2026 12:15:25 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Selected value: India from dropdown: By.id: country
+[INFO] 12-12-2026 12:15:25 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Element type : Automation_Stateinto elementBy.id: state
+[INFO] 12-12-2026 12:15:25 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Element type : Automation_Cityinto elementBy.id: city
+[INFO] 12-12-2026 12:15:25 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Element type : 12345into elementBy.id: zipcode
+[INFO] 12-12-2026 12:15:25 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Element type : 0123456789into elementBy.id: mobile_number
+[INFO] 12-12-2026 12:15:25 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Element clicked : By.cssSelector: button[data-qa='create-account']
+[DEBUG] 12-12-2026 12:15:29 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['email']
+[DEBUG] 12-12-2026 12:15:29 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['password']
+[DEBUG] 12-12-2026 12:15:30 [main] [org.apache.http.impl.conn.BasicClientConnectionManager] - Get connection for route {s}->https://www.automationexercise.com:443
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.impl.conn.DefaultClientConnectionOperator] - Connecting to www.automationexercise.com:443
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.client.protocol.RequestAddCookies] - CookieSpec selected: ignoreCookies
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.client.protocol.RequestAuthCache] - Auth cache not set in the context
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.client.protocol.RequestTargetAuthentication] - Target auth state: UNCHALLENGED
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.client.protocol.RequestProxyAuthentication] - Proxy auth state: UNCHALLENGED
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.impl.client.DefaultHttpClient] - Attempt 1 to execute request
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.impl.conn.DefaultClientConnection] - Sending request: DELETE /api/deleteAccount HTTP/1.1
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  >> "DELETE /api/deleteAccount HTTP/1.1[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  >> "Accept: */*[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  >> "Content-Type: application/x-www-form-urlencoded; charset=ISO-8859-1[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  >> "Content-Length: 66[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  >> "Host: www.automationexercise.com[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  >> "Connection: Keep-Alive[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  >> "User-Agent: Apache-HttpClient/4.5.7 (Java/26.0.1)[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  >> "Accept-Encoding: gzip,deflate[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  >> "[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - >> DELETE /api/deleteAccount HTTP/1.1
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - >> Accept: */*
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - >> Content-Type: application/x-www-form-urlencoded; charset=ISO-8859-1
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - >> Content-Length: 66
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - >> Host: www.automationexercise.com
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - >> Connection: Keep-Alive
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - >> User-Agent: Apache-HttpClient/4.5.7 (Java/26.0.1)
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - >> Accept-Encoding: gzip,deflate
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  >> "password=P%40ssw0rd&email=automationtest_1797070509556%40gmail.com"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "HTTP/1.1 200 OK[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "Date: Sat, 12 Dec 2026 10:15:32 GMT[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "Content-Type: text/html; charset=utf-8[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "Transfer-Encoding: chunked[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "Connection: keep-alive[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "vary: Accept,Cookie[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "referrer-policy: same-origin[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "x-frame-options: DENY[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "x-content-type-options: nosniff[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "allow: DELETE, OPTIONS[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "x-powered-by: Phusion Passenger(R) 6.3.0[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "status: 200 OK[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "Server: cloudflare[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "cf-cache-status: DYNAMIC[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=rPtnv%2Fv%2Bn5cCbDE4CEPGpaH3fb39yUXpuyldY4AcpWnJpCqrJez7huRynyuFc31Ips9S3TfNmwqXmSVXOSIFC%2FVygpgmQWT8H9v3XcHzN8f7SS%2BP%2FMWesJf8OiPU%2FQ1MhA3UM0QjGWOcUR93ag%3D%3D"}]}[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "Content-Encoding: gzip[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "CF-RAY: a68bf7e5c9506fd8-CDG[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "alt-svc: h3=":443"; ma=86400[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.impl.conn.DefaultClientConnection] - Receiving response: HTTP/1.1 200 OK
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - << HTTP/1.1 200 OK
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - << Date: Sat, 12 Dec 2026 10:15:32 GMT
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - << Content-Type: text/html; charset=utf-8
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - << Transfer-Encoding: chunked
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - << Connection: keep-alive
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - << vary: Accept,Cookie
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - << referrer-policy: same-origin
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - << x-frame-options: DENY
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - << x-content-type-options: nosniff
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - << allow: DELETE, OPTIONS
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - << x-powered-by: Phusion Passenger(R) 6.3.0
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - << status: 200 OK
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - << Server: cloudflare
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - << cf-cache-status: DYNAMIC
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - << Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=rPtnv%2Fv%2Bn5cCbDE4CEPGpaH3fb39yUXpuyldY4AcpWnJpCqrJez7huRynyuFc31Ips9S3TfNmwqXmSVXOSIFC%2FVygpgmQWT8H9v3XcHzN8f7SS%2BP%2FMWesJf8OiPU%2FQ1MhA3UM0QjGWOcUR93ag%3D%3D"}]}
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - << Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - << Content-Encoding: gzip
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - << CF-RAY: a68bf7e5c9506fd8-CDG
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.headers] - << alt-svc: h3=":443"; ma=86400
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.impl.client.DefaultHttpClient] - Connection can be kept alive indefinitely
+[DEBUG] 12-12-2026 12:15:31 [main] [io.restassured.internal.RestAssuredHttpBuilder] - Parsing response as: text/html; charset=utf-8
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "45[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "[0x1f][0x8b][0x8][0x0][0x0][0x0][0x0][0x0][0x0][0xff][0xab]V*J-.[0xc8][0xcf]+Nu[0xce]OIU[0xb2]R020[0xd0]QP[0xca]M-.NL[0x7][0xf1][0x95][0x1c][0x93][0x93][0xf3]K[0xf3]J[0x14]RRsRKRS[0x14][0x95]j[0x1][0xcc][0xd3][0x1a]44[0x0][0x0][0x0]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "0[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.wire] -  << "[\r][\n]"
+[DEBUG] 12-12-2026 12:15:31 [main] [io.restassured.internal.RestAssuredHttpBuilder] - Parsed data to instance of: class org.apache.http.conn.EofSensorInputStream
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.impl.conn.BasicClientConnectionManager] - Releasing connection org.apache.http.impl.conn.ManagedClientConnectionImpl@274de4bc
+[DEBUG] 12-12-2026 12:15:31 [main] [org.apache.http.impl.conn.BasicClientConnectionManager] - Connection can be kept alive indefinitely
+[INFO] 12-12-2026 12:15:32 [main] [com.AutomationExercises.utils.Logs.LogsManager] - <html>
+  <body>{"responseCode": 200, "message": "Account deleted!"}</body>
+</html>

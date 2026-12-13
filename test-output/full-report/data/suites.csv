@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Verify that a user can successfully register an account with valid data","17105","validSignUpTC","Surefire suite","2026-12-12","passed","2026-12-12","com.AutomationExercises.tests.RegisterTest","Surefire test","com.AutomationExercises.tests.RegisterTest","validSignUpTC"

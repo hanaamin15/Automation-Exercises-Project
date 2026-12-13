@@ -1,0 +1,32 @@
+[DEBUG] 07-12-2026 15:00:39 [main] [org.testng.TestNG] - suiteXmlPath: "/Users/hana.amin/Library/Caches/JetBrains/IntelliJIdea2026.1/temp-testng-customsuite.xml"
+[TRACE] 07-12-2026 15:00:40 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE ProductsTest.preCondition()[pri:0, instance:null] 282546785
+[TRACE] 07-12-2026 15:00:40 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 07-12-2026 15:00:40 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 07-12-2026 15:00:40 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 07-12-2026 15:00:40 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 07-12-2026 15:00:40 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE ProductsTest.setUp()[pri:0, instance:null] 1190544774
+[TRACE] 07-12-2026 15:00:40 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 07-12-2026 15:00:40 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 07-12-2026 15:00:40 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 07-12-2026 15:00:40 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 07-12-2026 15:00:40 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE ProductsTest.addProductToCartWithoutLogin()[pri:0, instance:com.AutomationExercises.tests.ProductsTest@3e39baf0] 1774778817
+[TRACE] 07-12-2026 15:00:40 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 07-12-2026 15:00:40 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 07-12-2026 15:00:40 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 07-12-2026 15:00:40 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[INFO] 07-12-2026 15:00:40 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Test Execution started
+[ERROR] 07-12-2026 15:00:40 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Failed to delete file/Users/hana.amin/IdeaProjects/DemoBlazeTAF/test-outputs/Logs/test.log/Users/hana.amin/IdeaProjects/DemoBlazeTAF/test-outputs/Logs/test.log
+[INFO] 07-12-2026 15:00:40 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directories cleaned
+[INFO] 07-12-2026 15:00:40 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directory createdtest-output/Screenshots/
+[INFO] 07-12-2026 15:00:40 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directories created
+[INFO] 07-12-2026 15:00:40 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Properties file loaded
+[INFO] 07-12-2026 15:00:41 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure environment variables set.
+[INFO] 07-12-2026 15:00:44 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure binaries already exist.
+[INFO] 07-12-2026 15:00:44 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure Environment variables set
+[INFO] 07-12-2026 15:00:44 [main] [org.testng.internal.Utils] - [TestNG] Running:
+  /Users/hana.amin/Library/Caches/JetBrains/IntelliJIdea2026.1/temp-testng-customsuite.xml
+
+[INFO] 07-12-2026 15:00:44 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Initializing GUIDriver with browser : CHROME
+[INFO] 07-12-2026 15:00:44 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Browser type: CHROME
+[INFO] 07-12-2026 15:00:54 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Navigate to URL : https://www.automationexercise.com
+[INFO] 07-12-2026 15:00:54 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Test CaseaddProductToCartWithoutLoginstarted

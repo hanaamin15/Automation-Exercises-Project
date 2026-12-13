@@ -1,0 +1,36 @@
+[DEBUG] 07-12-2026 15:32:44 [main] [org.testng.TestNG] - suiteXmlPath: "/Users/hana.amin/Library/Caches/JetBrains/IntelliJIdea2026.1/temp-testng-customsuite.xml"
+[TRACE] 07-12-2026 15:32:44 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE ProductsTest.preCondition()[pri:0, instance:null] 282546785
+[TRACE] 07-12-2026 15:32:44 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 07-12-2026 15:32:44 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 07-12-2026 15:32:44 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 07-12-2026 15:32:44 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 07-12-2026 15:32:44 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE ProductsTest.setUp()[pri:0, instance:null] 1190544774
+[TRACE] 07-12-2026 15:32:44 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 07-12-2026 15:32:44 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 07-12-2026 15:32:44 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 07-12-2026 15:32:44 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 07-12-2026 15:32:44 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE ProductsTest.addProductToCartWithoutLogin()[pri:0, instance:com.AutomationExercises.tests.ProductsTest@6ea246af] -1708030592
+[TRACE] 07-12-2026 15:32:44 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 07-12-2026 15:32:44 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 07-12-2026 15:32:44 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 07-12-2026 15:32:44 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[INFO] 07-12-2026 15:32:44 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Test Execution started
+[ERROR] 07-12-2026 15:32:45 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Failed to delete file/Users/hana.amin/IdeaProjects/DemoBlazeTAF/test-outputs/Logs/test.log/Users/hana.amin/IdeaProjects/DemoBlazeTAF/test-outputs/Logs/test.log
+[INFO] 07-12-2026 15:32:45 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directories cleaned
+[INFO] 07-12-2026 15:32:45 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directory createdtest-output/Screenshots/
+[INFO] 07-12-2026 15:32:45 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directories created
+[INFO] 07-12-2026 15:32:45 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Properties file loaded
+[INFO] 07-12-2026 15:32:45 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure environment variables set.
+[INFO] 07-12-2026 15:32:46 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure binaries already exist.
+[INFO] 07-12-2026 15:32:46 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure Environment variables set
+[INFO] 07-12-2026 15:32:46 [main] [org.testng.internal.Utils] - [TestNG] Running:
+  /Users/hana.amin/Library/Caches/JetBrains/IntelliJIdea2026.1/temp-testng-customsuite.xml
+
+[INFO] 07-12-2026 15:32:46 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Initializing GUIDriver with browser : CHROME
+[INFO] 07-12-2026 15:32:46 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Browser type: CHROME
+[INFO] 07-12-2026 15:32:58 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Navigate to URL : https://www.automationexercise.com
+[INFO] 07-12-2026 15:32:58 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Test CaseaddProductToCartWithoutLoginstarted
+[INFO] 07-12-2026 15:33:13 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Navigate to URL : https://www.automationexercise.com/products
+[DEBUG] 07-12-2026 15:33:13 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['product1']['name']
+[INFO] 07-12-2026 15:33:18 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Hovering over element: By.xpath: //div[@class='productinfo text-center']/p[normalize-space()='Men Tshirt']
+[INFO] 07-12-2026 15:33:18 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Capturing screenshot succeeded

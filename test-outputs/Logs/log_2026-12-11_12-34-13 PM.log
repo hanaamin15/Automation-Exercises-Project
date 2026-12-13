@@ -1,0 +1,18 @@
+[DEBUG] 11-12-2026 12:34:13 [main] [org.testng.TestNG] - suiteXmlPath: "/Users/hana.amin/Library/Caches/JetBrains/IntelliJIdea2026.1/temp-testng-customsuite.xml"
+[TRACE] 11-12-2026 12:34:14 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE BaseTest.preCondition()[pri:0, instance:null] 920034686
+[TRACE] 11-12-2026 12:34:14 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE InvoiceTest.setUp()[pri:0, instance:null] 138633861
+[TRACE] 11-12-2026 12:34:14 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.setUp()[pri:0, instance:null] ==> BaseTest.preCondition()[pri:0, instance:null]
+[TRACE] 11-12-2026 12:34:14 [main] [org.testng.internal.Graph] - [Graph]   REMOVED BaseTest.preCondition()[pri:0, instance:null] FROM INDEPENDENT OBJECTS
+[TRACE] 11-12-2026 12:34:14 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 11-12-2026 12:34:14 [ForkJoinPool.commonPool-worker-1] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.setUp()[pri:0, instance:null] ==> BaseTest.preCondition()[pri:0, instance:null]
+[TRACE] 11-12-2026 12:34:14 [main] [org.testng.internal.Graph] - [Graph]   REMOVED PRED BaseTest.preCondition()[pri:0, instance:null] FROM NODE InvoiceTest.setUp()[pri:0, instance:null]
+[TRACE] 11-12-2026 12:34:14 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 11-12-2026 12:34:14 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 11-12-2026 12:34:14 [main] [org.testng.internal.Graph] - [Graph]               BaseTest.preCondition()[pri:0, instance:null]
+[TRACE] 11-12-2026 12:34:14 [main] [org.testng.internal.Graph] - [Graph]               InvoiceTest.setUp()[pri:0, instance:null]
+[TRACE] 11-12-2026 12:34:14 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 11-12-2026 12:34:14 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@1e225820] -951716625
+[TRACE] 11-12-2026 12:34:14 [main] [org.testng.internal.Graph] - [Graph]   ADDING PREDECESSOR FOR InvoiceTest.loginToAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@1e225820] ==> InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@1e225820]
+[TRACE] 11-12-2026 12:34:14 [main] [org.testng.internal.Graph] - [Graph]   REMOVED InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@1e225820] FROM INDEPENDENT OBJECTS
+[TRACE] 11-12-2026 12:34:14 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE InvoiceTest.registerNewAccount()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@1e225820] 1772609974
+[TRACE] 11-12-2026 12:34:14 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE InvoiceTest.paymentTest()[pri:0, instance:com.AutomationExercises.tests.InvoiceTest@1e225820] -801201922

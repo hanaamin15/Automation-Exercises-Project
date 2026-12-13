@@ -1,0 +1,33 @@
+[TRACE] 12-12-2026 12:13:37 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE ProductsTest.preCondition()[pri:0, instance:null] 282546785
+[TRACE] 12-12-2026 12:13:37 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 12-12-2026 12:13:37 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 12-12-2026 12:13:37 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 12-12-2026 12:13:37 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 12-12-2026 12:13:37 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE ProductsTest.setUp()[pri:0, instance:null] 1190544774
+[TRACE] 12-12-2026 12:13:37 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 12-12-2026 12:13:37 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 12-12-2026 12:13:37 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 12-12-2026 12:13:37 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 12-12-2026 12:13:37 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE ProductsTest.searchForProductWithoutLogin()[pri:0, instance:com.AutomationExercises.tests.ProductsTest@259b85d6] 1439502978
+[TRACE] 12-12-2026 12:13:37 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE ProductsTest.addProductToCartWithoutLogin()[pri:0, instance:com.AutomationExercises.tests.ProductsTest@259b85d6] 1361757351
+[TRACE] 12-12-2026 12:13:37 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 12-12-2026 12:13:37 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 12-12-2026 12:13:37 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 12-12-2026 12:13:37 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[INFO] 12-12-2026 12:13:37 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Test Execution started
+[ERROR] 12-12-2026 12:13:37 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Failed to delete file/Users/hana.amin/IdeaProjects/DemoBlazeTAF/test-outputs/Logs/test.log/Users/hana.amin/IdeaProjects/DemoBlazeTAF/test-outputs/Logs/test.log
+[INFO] 12-12-2026 12:13:37 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directories cleaned
+[INFO] 12-12-2026 12:13:37 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directory createdtest-output/Screenshots/
+[INFO] 12-12-2026 12:13:37 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directory createdsrc/test/resources/downloads/
+[INFO] 12-12-2026 12:13:37 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directories created
+[INFO] 12-12-2026 12:13:37 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Properties file loaded
+[INFO] 12-12-2026 12:13:37 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure environment variables set.
+[INFO] 12-12-2026 12:13:39 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure binaries already exist.
+[INFO] 12-12-2026 12:13:39 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure Environment variables set
+[INFO] 12-12-2026 12:13:39 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Initializing GUIDriver with browser : CHROME
+[INFO] 12-12-2026 12:13:39 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Browser type: CHROME
+[INFO] 12-12-2026 12:13:44 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Navigate to URL : https://www.automationexercise.com
+[INFO] 12-12-2026 12:13:44 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Test CaseaddProductToCartWithoutLoginstarted
+[INFO] 12-12-2026 12:13:45 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Navigate to URL : https://www.automationexercise.com/products
+[DEBUG] 12-12-2026 12:13:45 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['product1']['name']
+[INFO] 12-12-2026 12:13:46 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Hovering over element: By.xpath: //div[@class='product-image-wrapper'][.//p[contains(.,'Men Tshirt')]]

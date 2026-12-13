@@ -1,0 +1,17 @@
+[DEBUG] 03-12-2026 11:47:49 [main] [org.testng.TestNG] - suiteXmlPath: "/Users/hana.amin/Library/Caches/JetBrains/IntelliJIdea2026.1/temp-testng-customsuite.xml"
+[TRACE] 03-12-2026 11:47:50 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE RegisterTest.setUp()[pri:0, instance:null] -1684000957
+[TRACE] 03-12-2026 11:47:50 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 03-12-2026 11:47:50 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 03-12-2026 11:47:50 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 03-12-2026 11:47:50 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 03-12-2026 11:47:50 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE RegisterTest.signUpTC()[pri:0, instance:com.AutomationExercises.tests.RegisterTest@9ab310b] 1868703854
+[TRACE] 03-12-2026 11:47:50 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 03-12-2026 11:47:50 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 03-12-2026 11:47:50 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 03-12-2026 11:47:50 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[INFO] 03-12-2026 11:47:50 [main] [org.testng.internal.Utils] - [TestNG] Running:
+  /Users/hana.amin/Library/Caches/JetBrains/IntelliJIdea2026.1/temp-testng-customsuite.xml
+
+[INFO] 03-12-2026 11:47:50 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Initializing GUIDriver with browser : CHROME
+[INFO] 03-12-2026 11:47:50 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Browser type: CHROME
+[INFO] 03-12-2026 11:47:58 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Navigate to URL : https://www.automationexercise.com/#google_vignette

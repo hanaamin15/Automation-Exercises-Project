@@ -1,0 +1,50 @@
+[DEBUG] 09-12-2026 10:45:11 [main] [org.testng.TestNG] - suiteXmlPath: "/Users/hana.amin/Library/Caches/JetBrains/IntelliJIdea2026.1/temp-testng-customsuite.xml"
+[TRACE] 09-12-2026 10:45:12 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE CartTest.preCondition()[pri:0, instance:null] -1646899155
+[TRACE] 09-12-2026 10:45:12 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 09-12-2026 10:45:12 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 09-12-2026 10:45:12 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 09-12-2026 10:45:12 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 09-12-2026 10:45:12 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE CartTest.setUp()[pri:0, instance:null] -872986806
+[TRACE] 09-12-2026 10:45:12 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 09-12-2026 10:45:12 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 09-12-2026 10:45:12 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 09-12-2026 10:45:12 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 09-12-2026 10:45:12 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE CartTest.verifyProductDetailsOnCart()[pri:0, instance:com.AutomationExercises.tests.CartTest@d7bbf12] 1332707350
+[TRACE] 09-12-2026 10:45:12 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 09-12-2026 10:45:12 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 09-12-2026 10:45:12 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 09-12-2026 10:45:12 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[INFO] 09-12-2026 10:45:12 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Test Execution started
+[ERROR] 09-12-2026 10:45:12 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Failed to delete file/Users/hana.amin/IdeaProjects/DemoBlazeTAF/test-outputs/Logs/test.log/Users/hana.amin/IdeaProjects/DemoBlazeTAF/test-outputs/Logs/test.log
+[INFO] 09-12-2026 10:45:12 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directories cleaned
+[INFO] 09-12-2026 10:45:12 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directory createdtest-output/Screenshots/
+[INFO] 09-12-2026 10:45:12 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directories created
+[INFO] 09-12-2026 10:45:12 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Properties file loaded
+[INFO] 09-12-2026 10:45:12 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure environment variables set.
+[INFO] 09-12-2026 10:45:16 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure binaries already exist.
+[INFO] 09-12-2026 10:45:16 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure Environment variables set
+[INFO] 09-12-2026 10:45:16 [main] [org.testng.internal.Utils] - [TestNG] Running:
+  /Users/hana.amin/Library/Caches/JetBrains/IntelliJIdea2026.1/temp-testng-customsuite.xml
+
+[INFO] 09-12-2026 10:45:17 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Initializing GUIDriver with browser : CHROME
+[INFO] 09-12-2026 10:45:17 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Browser type: CHROME
+[INFO] 09-12-2026 10:45:27 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Navigate to URL : https://www.automationexercise.com
+[INFO] 09-12-2026 10:45:27 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Test CaseverifyProductDetailsOnCartstarted
+[INFO] 09-12-2026 10:45:33 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Navigate to URL : https://www.automationexercise.com/products
+[DEBUG] 09-12-2026 10:45:33 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['product']['name']
+[INFO] 09-12-2026 10:45:33 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Hovering over element: By.xpath: //div[@class='product-image-wrapper'][.//p[contains(.,'Men Tshirt')]]
+[INFO] 09-12-2026 10:45:33 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Element clicked : By.xpath: //div[@class='product-image-wrapper'][.//p[contains(.,'Men Tshirt')]]//div[@class='product-overlay']//a[contains(@class,'add-to-cart')]
+[DEBUG] 09-12-2026 10:45:33 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['messages']['cartAdded']
+[INFO] 09-12-2026 10:45:33 [main] [com.AutomationExercises.utils.Logs.LogsManager] - text from element: By.cssSelector: p.text-centerText: 
+[INFO] 09-12-2026 10:45:34 [main] [com.AutomationExercises.utils.Logs.LogsManager] - text from element: By.cssSelector: p.text-centerText: Your product has been added to cart.
+[INFO] 09-12-2026 10:45:34 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Validating item added label: Your product has been added to cart.
+[INFO] 09-12-2026 10:46:51 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Element clicked : By.xpath: //u[text()='View Cart']
+[DEBUG] 09-12-2026 10:46:51 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['product']['name']
+[DEBUG] 09-12-2026 10:46:51 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['product']['price']
+[DEBUG] 09-12-2026 10:46:51 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['product']['quantity']
+[DEBUG] 09-12-2026 10:46:51 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['product']['total']
+[INFO] 09-12-2026 10:46:51 [main] [com.AutomationExercises.utils.Logs.LogsManager] - text from element: By.xpath: //a[normalize-space()='Men Tshirt']Text: Men Tshirt
+[INFO] 09-12-2026 10:46:51 [main] [com.AutomationExercises.utils.Logs.LogsManager] - text from element: By.xpath: //p[normalize-space()='Rs. 400']Text: Rs. 400
+[INFO] 09-12-2026 10:46:51 [main] [com.AutomationExercises.utils.Logs.LogsManager] - text from element: By.xpath: //button[normalize-space()='1']Text: 1
+[INFO] 09-12-2026 10:46:51 [main] [com.AutomationExercises.utils.Logs.LogsManager] - text from element: By.xpath: //p[@class='cart_total_price' and normalize-space()='Rs. 400']Text: Rs. 400
+[INFO] 09-12-2026 10:46:52 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Capturing screenshot succeeded

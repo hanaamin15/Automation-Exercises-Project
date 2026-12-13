@@ -1,0 +1,45 @@
+[DEBUG] 07-12-2026 14:48:49 [main] [org.testng.TestNG] - suiteXmlPath: "/Users/hana.amin/Library/Caches/JetBrains/IntelliJIdea2026.1/temp-testng-customsuite.xml"
+[TRACE] 07-12-2026 14:48:50 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE ProductsTest.preCondition()[pri:0, instance:null] 282546785
+[TRACE] 07-12-2026 14:48:50 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 07-12-2026 14:48:50 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 07-12-2026 14:48:50 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 07-12-2026 14:48:50 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 07-12-2026 14:48:50 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE ProductsTest.setUp()[pri:0, instance:null] 1190544774
+[TRACE] 07-12-2026 14:48:50 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 07-12-2026 14:48:50 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 07-12-2026 14:48:50 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 07-12-2026 14:48:50 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 07-12-2026 14:48:50 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE ProductsTest.searchForProductWithoutLogin()[pri:0, instance:com.AutomationExercises.tests.ProductsTest@144ab983] 1148995119
+[TRACE] 07-12-2026 14:48:50 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 07-12-2026 14:48:50 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 07-12-2026 14:48:50 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 07-12-2026 14:48:50 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[INFO] 07-12-2026 14:48:50 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Test Execution started
+[ERROR] 07-12-2026 14:48:50 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Failed to delete file/Users/hana.amin/IdeaProjects/DemoBlazeTAF/test-outputs/Logs/test.log/Users/hana.amin/IdeaProjects/DemoBlazeTAF/test-outputs/Logs/test.log
+[INFO] 07-12-2026 14:48:50 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directories cleaned
+[INFO] 07-12-2026 14:48:50 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directory createdtest-output/Screenshots/
+[INFO] 07-12-2026 14:48:50 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directories created
+[INFO] 07-12-2026 14:48:50 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Properties file loaded
+[INFO] 07-12-2026 14:48:50 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure environment variables set.
+[INFO] 07-12-2026 14:48:52 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure binaries already exist.
+[INFO] 07-12-2026 14:48:52 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure Environment variables set
+[INFO] 07-12-2026 14:48:52 [main] [org.testng.internal.Utils] - [TestNG] Running:
+  /Users/hana.amin/Library/Caches/JetBrains/IntelliJIdea2026.1/temp-testng-customsuite.xml
+
+[INFO] 07-12-2026 14:48:52 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Initializing GUIDriver with browser : CHROME
+[INFO] 07-12-2026 14:48:52 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Browser type: CHROME
+[INFO] 07-12-2026 14:49:02 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Navigate to URL : https://www.automationexercise.com
+[INFO] 07-12-2026 14:49:02 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Test CasesearchForProductWithoutLoginstarted
+[INFO] 07-12-2026 14:50:20 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Navigate to URL : https://www.automationexercise.com/products
+[DEBUG] 07-12-2026 14:50:21 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['searchedProduct']['name']
+[INFO] 07-12-2026 14:50:21 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Element type : Blue Topinto elementBy.id: search_product
+[INFO] 07-12-2026 14:50:25 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Element clicked : By.id: submit_search
+[DEBUG] 07-12-2026 14:50:25 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['searchedProduct']['name']
+[DEBUG] 07-12-2026 14:50:25 [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['searchedProduct']['price']
+[INFO] 07-12-2026 14:50:25 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Hovering over element: By.xpath: //div[@class='overlay-content']/p[.='Blue Top']
+[INFO] 07-12-2026 14:50:25 [main] [com.AutomationExercises.utils.Logs.LogsManager] - text from element: By.xpath: //div[@class='overlay-content']/p[.='Blue Top']Text: 
+[INFO] 07-12-2026 14:50:26 [main] [com.AutomationExercises.utils.Logs.LogsManager] - text from element: By.xpath: //div[@class='overlay-content']/p[.='Blue Top']Text: Blue Top
+[INFO] 07-12-2026 14:50:26 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Hovering over element: By.xpath: //div[@class='overlay-content']/p[.='Blue Top']
+[INFO] 07-12-2026 14:50:26 [main] [com.AutomationExercises.utils.Logs.LogsManager] - text from element: By.xpath: //div[@class='overlay-content']/p[.='Blue Top'] //preceding-sibling::h2Text: Rs. 500
+[INFO] 07-12-2026 14:50:26 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Validating product details for product: Blue Top with price: Rs. 500
+[INFO] 07-12-2026 14:50:26 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Capturing screenshot succeeded

@@ -1,0 +1,27 @@
+[DEBUG] 03-12-2026 11:50:48 [main] [org.testng.TestNG] - suiteXmlPath: "/Users/hana.amin/Library/Caches/JetBrains/IntelliJIdea2026.1/temp-testng-customsuite.xml"
+[TRACE] 03-12-2026 11:50:49 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE RegisterTest.setUp()[pri:0, instance:null] -1684000957
+[TRACE] 03-12-2026 11:50:49 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 03-12-2026 11:50:49 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 03-12-2026 11:50:49 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 03-12-2026 11:50:49 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[TRACE] 03-12-2026 11:50:49 [main] [org.testng.internal.Graph] - [Graph] ADDING NODE RegisterTest.signUpTC()[pri:0, instance:com.AutomationExercises.tests.RegisterTest@49fb0bbd] -1347288288
+[TRACE] 03-12-2026 11:50:49 [main] [org.testng.internal.Graph] - [Graph] ================ SORTING
+[TRACE] 03-12-2026 11:50:49 [main] [org.testng.internal.Graph] - [Graph] =============== DONE SORTING
+[TRACE] 03-12-2026 11:50:49 [main] [org.testng.internal.Graph] - [Graph] ====== SORTED NODES
+[TRACE] 03-12-2026 11:50:49 [main] [org.testng.internal.Graph] - [Graph] ====== END SORTED NODES
+[INFO] 03-12-2026 11:50:49 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Test Execution started
+[INFO] 03-12-2026 11:50:49 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directories cleaned
+[INFO] 03-12-2026 11:50:49 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directory createdtest-output/Screenshots/
+[INFO] 03-12-2026 11:50:49 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Directories created
+[INFO] 03-12-2026 11:50:49 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Properties file loaded
+[INFO] 03-12-2026 11:50:49 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure environment variables set.
+[INFO] 03-12-2026 11:51:18 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure binaries downloaded and extracted.
+[INFO] 03-12-2026 11:51:18 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Allure Environment variables set
+[INFO] 03-12-2026 11:51:18 [main] [org.testng.internal.Utils] - [TestNG] Running:
+  /Users/hana.amin/Library/Caches/JetBrains/IntelliJIdea2026.1/temp-testng-customsuite.xml
+
+[INFO] 03-12-2026 11:51:18 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Initializing GUIDriver with browser : CHROME
+[INFO] 03-12-2026 11:51:18 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Browser type: CHROME
+[INFO] 03-12-2026 11:51:27 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Navigate to URL : https://www.automationexercise.com/#google_vignette
+[INFO] 03-12-2026 11:51:27 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Test CasesignUpTCstarted
+[INFO] 03-12-2026 11:51:28 [main] [com.AutomationExercises.utils.Logs.LogsManager] - Capturing screenshot succeeded
