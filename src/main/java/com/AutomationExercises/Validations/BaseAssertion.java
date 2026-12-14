@@ -58,9 +58,7 @@ public abstract class BaseAssertion {
 
     //verify that file exists
     public void assertFileExists(String fileName , String message) {
-        waitManager.fluentWait().until(
-                d->FileUtils.ifFileExists(fileName)
-        );
+       boolean fileExists = FileUtils.isFileExist(fileName,3);
         assertTrue(FileUtils.ifFileExists(fileName), message);
     }
 }

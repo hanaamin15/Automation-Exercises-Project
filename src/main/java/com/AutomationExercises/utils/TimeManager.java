@@ -6,7 +6,7 @@ import java.util.Date;
 public class TimeManager {
     //this used in :screenshots - logs - reports
     public static String getTimeStamp(){
-        return new SimpleDateFormat("yyyy-MM-dd HH:mm:ss").format(new Date());
+        return new SimpleDateFormat("yyyy-MM-dd_HH-mm-ss").format(new Date());
     }
     // unique timestamp for each data
     public static String getSimpleTimeStamp (){

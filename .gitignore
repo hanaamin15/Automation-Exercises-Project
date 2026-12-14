@@ -37,3 +37,7 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+# Generated Test Reports and Execution Files
+/test-output/
+/test-outputs/
